@@ -3,7 +3,7 @@ ZenHub is a management tool used to organize user-stories and issues into 2-week
 
 There are two options to view the ZenHub board:
 1. Log into https://app.zenhub.com/login using your GitHub account. 
-2. Download the ZenHub for GitHub extension on https://www.zenhub.com/extension. This allows you to view the ZenHub board on GitHub.
+2. Download the ZenHub for GitHub extension on https://www.zenhub.com/extension. This allows you to view the ZenHub board in the corresponding GitHub repository.
 
 ## Sprints using ZenHub Pipelines
 The Website-Adoptium project is organized into repeating 2 week sprints. 
