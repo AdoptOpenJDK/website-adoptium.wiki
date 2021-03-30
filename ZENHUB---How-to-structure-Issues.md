@@ -29,7 +29,7 @@ Issues created on ZenHub are organized into different pipelines:
 
 **Documentation** - Issues that request updates to our documentation
 
-**Enhancement** - Issues that enhance the code or documentation of the repo in any way
+**Feature** - Issues that enhance the code or documentation of the repo in any way
 
 **Bug** - Issues that are problems in the code as reported by the community
 
