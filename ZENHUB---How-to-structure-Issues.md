@@ -25,6 +25,8 @@ Issues created on ZenHub are organized into different pipelines:
 ### Issue Templates
 When creating a **user story**, **feature request** or **bug report** use the corresponding templates. The templates provide a rough outline of how to structure the issue.
 
+The templates can be found [here](https://github.com/AdoptOpenJDK/website-adoptium/tree/main/.github/ISSUE_TEMPLATE).
+
 ### Issue Labels
 **user story** - A user story is an informal, general explanation of a software feature written from the perspective of the end user. They usually describe a single feature that is to be implemented. User stories are also labelled as Epics as they usually consist of multiple issues.
 
