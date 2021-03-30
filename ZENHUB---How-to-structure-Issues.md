@@ -43,6 +43,8 @@ Issues created on ZenHub are organized into different pipelines:
 
 **WeMakeIt** - These issues can be ignored by contributors that don't belong to the 'ZHAW PM4 Programming Team'.
 
+The complete list of labels can be found [here](https://github.com/AdoptOpenJDK/website-adoptium/labels)
+
 ### Sprints
 When moving an issue into the pipeline 'Sprint Backlog' or when creating the issue the sprint to which the issue belongs should be specified.
 ### Estimates
