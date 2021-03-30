@@ -33,8 +33,6 @@ Issues created on ZenHub are organized into different pipelines:
 
 **Bug** - Issues that are problems in the code as reported by the community
 
-**Feature** - Issues that bring new functionality into the existing environment
-
 **Important** - High priority issues that are not buildbreakers but may still require more attention than others
 
 **Help wanted** - Issues that need an extra hand helping out with them
