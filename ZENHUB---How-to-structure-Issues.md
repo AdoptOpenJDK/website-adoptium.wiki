@@ -21,17 +21,17 @@ Issues created on ZenHub are organized into different pipelines:
 
 **Closed** - Completed issues that don't require a review
 
-**Bug** - Issues that are problems in the code as reported by the community
-
-**Feature** - Issues that bring new functionality into the existing environment
-
 ## Creating Issues
 ### Issue Labels
 **user story** - A user story is an informal, general explanation of a software feature written from the perspective of the end user. They usually describe a single feature that is to be implemented. User stories are also labelled as Epics as they usually consist of multiple issues.
 
 **Epic** - Epics are issues that encompass multiple other issues.
 
-**Documentation**, **Bug**, **Enhancement** - These labels are self-explanatory and describe the content of the issue.
+**Documentation**, **Enhancement** - These labels are self-explanatory and describe the content of the issue.
+
+**Bug** - Issues that are problems in the code as reported by the community
+
+**Feature** - Issues that bring new functionality into the existing environment
 
 **WeMakeIt** - These issues can be ignored by contributors that don't belong to the 'ZHAW PM4 Programming Team'.
 ### Sprints
