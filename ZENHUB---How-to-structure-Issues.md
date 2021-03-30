@@ -27,11 +27,21 @@ Issues created on ZenHub are organized into different pipelines:
 
 **Epic** - Epics are issues that encompass multiple other issues.
 
-**Documentation**, **Enhancement** - These labels are self-explanatory and describe the content of the issue.
+**Documentation** - Issues that request updates to our documentation
+
+**Enhancement** - Issues that enhance the code or documentation of the repo in any way
 
 **Bug** - Issues that are problems in the code as reported by the community
 
 **Feature** - Issues that bring new functionality into the existing environment
+
+**Important** - High priority issues that are not buildbreakers but may still require more attention than others
+
+**Help wanted** - Issues that need an extra hand helping out with them
+
+**Question** - Issues that are queries about the code base or potential problems that have been spotted
+
+**Testing** - Issues that enhance or fix our test suites
 
 **WeMakeIt** - These issues can be ignored by contributors that don't belong to the 'ZHAW PM4 Programming Team'.
 ### Sprints
