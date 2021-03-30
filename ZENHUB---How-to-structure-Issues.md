@@ -22,6 +22,9 @@ Issues created on ZenHub are organized into different pipelines:
 **Closed** - Completed issues that don't require a review
 
 ## Creating Issues
+### Issue Templates
+
+
 ### Issue Labels
 **user story** - A user story is an informal, general explanation of a software feature written from the perspective of the end user. They usually describe a single feature that is to be implemented. User stories are also labelled as Epics as they usually consist of multiple issues.
 
