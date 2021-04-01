@@ -17,7 +17,7 @@ Issues created on ZenHub are organized into different pipelines:
 
 **In Progress** - Issues in the current sprint that are currently under development. If these Issues aren't completed in the current sprint, they are moved to the next sprint.
 
-**Review/QA** - Completed issues that still require a review from other developers
+**Review/QA** - Completed issues that still require a review from other developers. If these Issues are still in the Review/QA pipeline at the end of the sprint they are moved to the next sprint.
 
 **Closed** - Completed issues that don't require a review
 
