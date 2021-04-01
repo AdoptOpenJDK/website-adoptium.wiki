@@ -38,6 +38,8 @@ The templates can be found [here](https://github.com/AdoptOpenJDK/website-adopti
 
 **Bug** - Issues that are problems in the code as reported by the community
 
+**Infrastructure** - Issues that impact the infrastructure 
+
 **Important** - High priority issues that are not buildbreakers but may still require more attention than others
 
 **Help wanted** - Issues that need an extra hand helping out with them
